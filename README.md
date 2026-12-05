@@ -1,6 +1,6 @@
 # Hi, I'm Yavuz 👋
 
-**Cloud Platform Engineer** — Kubernetes · OpenShift · Cloud Infrastructure
+**Cloud Platform Engineer** — Kubernetes · OpenShift · Cloud & AI Infrastructure
 
 I build and run platforms: Kubernetes clusters, GitOps delivery and the automation around them.
 In my own lab I apply the same practices to self-hosted AI on Apple Silicon.
@@ -15,6 +15,8 @@ In my own lab I apply the same practices to self-hosted AI on Apple Silicon.
 
 ### 🛠️ Tech
 
+**Platform**
+
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
 ![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?logo=redhatopenshift&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=white)
@@ -22,8 +24,16 @@ In my own lab I apply the same practices to self-hosted AI on Apple Silicon.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+
+**AI**
+
+![Self-hosted LLMs](https://img.shields.io/badge/LLMs-self--hosted-6E40C9)
+![MLX](https://img.shields.io/badge/MLX-Apple%20Silicon-000000?logo=apple&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)
+![Open WebUI](https://img.shields.io/badge/Open%20WebUI-1F1F1F)
+![Qwen](https://img.shields.io/badge/Qwen-615CED)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
 ### 📫 Contact
 
